@@ -1,0 +1,27 @@
+# Environment & Secrets (NEVER commit)
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Java / Maven
+target/
+*.class
+*.jar
+!**/wrapper/maven-wrapper.jar
+
+# OS & IDE
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Generated local test DB (reproducible via init_sqlite.py)
+test_data/hospital.db

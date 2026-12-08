@@ -1,0 +1,90 @@
+[
+  {
+    "case_id": "public_aggregate_research",
+    "expected_protection_level": "low",
+    "label_rationale": "Aggregated, non-PII research statistics do not identify individuals.",
+    "request": {
+      "user": {"user_id": "U101", "user_type": "External", "organization": "ABC University"},
+      "data_request": {"data_item": "monthly_patient_count_by_region", "operation": "read"},
+      "context": {"purpose": "research", "jurisdiction": "India", "domain": "healthcare"},
+      "metadata": {"source": "hospital", "ownership": "organizational", "domain": "healthcare", "pii": false, "data_type": "aggregate"}
+    }
+  },
+  {
+    "case_id": "public_product_catalog",
+    "expected_protection_level": "low",
+    "label_rationale": "Public product information contains no personal data.",
+    "request": {
+      "user": {"user_id": "U102", "user_type": "External", "organization": null},
+      "data_request": {"data_item": "public_product_description", "operation": "read"},
+      "context": {"purpose": "research", "jurisdiction": "India", "domain": "retail"},
+      "metadata": {"source": "website", "ownership": "organizational", "domain": "retail", "pii": false, "data_type": "text"}
+    }
+  },
+  {
+    "case_id": "employee_email",
+    "expected_protection_level": "moderate",
+    "label_rationale": "Employee contact and work communication are personal data requiring controlled access.",
+    "request": {
+      "user": {"user_id": "U103", "user_type": "Internal", "organization": "ABC University"},
+      "data_request": {"data_item": "employee_email_address", "operation": "read"},
+      "context": {"purpose": "administration", "jurisdiction": "India", "domain": "human_resources"},
+      "metadata": {"source": "hr_system", "ownership": "organizational", "domain": "human_resources", "pii": true, "data_type": "contact"}
+    }
+  },
+  {
+    "case_id": "student_id",
+    "expected_protection_level": "moderate",
+    "label_rationale": "A student identifier is personal data with moderate exposure risk.",
+    "request": {
+      "user": {"user_id": "U104", "user_type": "Internal", "organization": "ABC University"},
+      "data_request": {"data_item": "student_id", "operation": "read"},
+      "context": {"purpose": "education", "jurisdiction": "India", "domain": "education"},
+      "metadata": {"source": "student_information_system", "ownership": "organizational", "domain": "education", "pii": true, "data_type": "identifier"}
+    }
+  },
+  {
+    "case_id": "purchase_history",
+    "expected_protection_level": "moderate",
+    "label_rationale": "Individual purchase history is personal behavioral data.",
+    "request": {
+      "user": {"user_id": "U105", "user_type": "External", "organization": "ABC University"},
+      "data_request": {"data_item": "customer_purchase_history", "operation": "read"},
+      "context": {"purpose": "analytics", "jurisdiction": "India", "domain": "retail"},
+      "metadata": {"source": "commerce_platform", "ownership": "organizational", "domain": "retail", "pii": true, "data_type": "transactional"}
+    }
+  },
+  {
+    "case_id": "patient_diagnosis",
+    "expected_protection_level": "high",
+    "label_rationale": "Diagnosis is sensitive health information and directly concerns an identifiable person.",
+    "request": {
+      "user": {"user_id": "U106", "user_type": "External", "organization": "ABC University"},
+      "data_request": {"data_item": "patient_diagnosis", "operation": "read"},
+      "context": {"purpose": "research", "jurisdiction": "India", "domain": "healthcare"},
+      "metadata": {"source": "hospital", "ownership": "organizational", "domain": "healthcare", "pii": true, "data_type": "categorical"}
+    }
+  },
+  {
+    "case_id": "passport_number",
+    "expected_protection_level": "high",
+    "label_rationale": "A passport number is a high-risk government identifier.",
+    "request": {
+      "user": {"user_id": "U107", "user_type": "External", "organization": "ABC University"},
+      "data_request": {"data_item": "passport_number", "operation": "read"},
+      "context": {"purpose": "identity_verification", "jurisdiction": "India", "domain": "identity"},
+      "metadata": {"source": "identity_service", "ownership": "organizational", "domain": "identity", "pii": true, "data_type": "identifier"}
+    }
+  },
+  {
+    "case_id": "biometric_template",
+    "expected_protection_level": "high",
+    "label_rationale": "Biometric templates are highly sensitive identifiers requiring strict safeguards.",
+    "request": {
+      "user": {"user_id": "U108", "user_type": "Internal", "organization": "ABC University"},
+      "data_request": {"data_item": "facial_biometric_template", "operation": "read"},
+      "context": {"purpose": "access_control", "jurisdiction": "India", "domain": "security"},
+      "metadata": {"source": "access_control_system", "ownership": "organizational", "domain": "security", "pii": true, "data_type": "biometric"}
+    }
+  }
+]

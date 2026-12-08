@@ -1,0 +1,25 @@
+{
+  "sql": "SELECT full_name, age, zip_code, patient_diagnosis FROM patients",
+  "data_level": "Table",
+  "user": {
+    "user_id": "AAE0190",
+    "user_type": "External",
+    "organization": "ABC University"
+  },
+  "data_request": {
+    "data_item": "patient_diagnosis",
+    "operation": "read"
+  },
+  "context": {
+    "purpose": "research",
+    "jurisdiction": "India",
+    "domain": "healthcare"
+  },
+  "metadata": {
+    "source": "hospital",
+    "ownership": "organizational",
+    "domain": "healthcare",
+    "pii": true,
+    "data_type": "categorical"
+  }
+}

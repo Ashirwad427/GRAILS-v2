@@ -1,0 +1,381 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2964.802666666666 1724" width="2964.802666666666" height="1724" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, monospace; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="cls-inherit" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto-start-reverse">
+    <polygon points="0 0, 12 5, 0 10" fill="var(--bg)" stroke="var(--_arrow)" stroke-width="1.5" />
+  </marker>
+  <marker id="cls-composition" markerWidth="12" markerHeight="10" refX="0" refY="5" orient="auto-start-reverse">
+    <polygon points="6 0, 12 5, 6 10, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="1" />
+  </marker>
+  <marker id="cls-aggregation" markerWidth="12" markerHeight="10" refX="0" refY="5" orient="auto-start-reverse">
+    <polygon points="6 0, 12 5, 6 10, 0 5" fill="var(--bg)" stroke="var(--_arrow)" stroke-width="1.5" />
+  </marker>
+  <marker id="cls-arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto-start-reverse">
+    <polyline points="0 0, 8 3, 0 6" fill="none" stroke="var(--_arrow)" stroke-width="1.5" />
+  </marker>
+</defs>
+<polyline class="class-relationship" data-from="AnonymizationExecutor" data-to="QueryMiddleware" data-type="association" data-marker-at="to" points="982.2894285714285,228 982.2894285714285,258 1212.0359999999998,258 1212.0359999999998,288" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="AnonymizationExecutor" data-to="TechniqueRegistry" data-type="association" data-marker-at="to" points="1096.2322857142858,228 1096.2322857142858,238 2274.336,238 2274.336,326" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="AnonymizationExecutor" data-to="RewriterRegistry" data-type="association" data-marker-at="to" points="1039.2608571428573,228 1039.2608571428573,248 1601.336,248 1601.336,326" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="AnonymizationExecutor" data-to="SpecCache" data-type="association" data-marker-at="to" points="811.3751428571428,228 811.3751428571428,238 239.4,238 239.4,318" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="AnonymizationExecutor" data-to="SchemaCatalog" data-type="association" data-marker-at="to" points="868.3465714285715,228 868.3465714285715,248 632,248 632,288" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="AnonymizationExecutor" data-to="AnonymizationExecutionResult" data-type="dependency" data-marker-at="to" points="925.318,228 925.318,288" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="TechniqueRegistry" data-to="AnonymizationTechnique" data-type="aggregation" data-marker-at="from" points="2274.336,434 2274.336,612" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-aggregation)" />
+<polyline class="class-relationship" data-from="RewriterRegistry" data-to="TechniqueRewriter" data-type="aggregation" data-marker-at="from" points="1601.336,434 1601.336,544" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-aggregation)" />
+<polyline class="class-relationship" data-from="QueryMiddleware" data-to="CalciteQueryMiddleware" data-type="realization" data-marker-at="from" points="1212.0359999999998,472 1212.0359999999998,532" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="AnonymizationTechnique" data-to="KAnonymityTechnique" data-type="realization" data-marker-at="from" points="2274.336,660 2274.336,800" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="TechniqueRewriter" data-to="CalciteKAnonymityRewriter" data-type="realization" data-marker-at="from" points="1601.336,728 1601.336,853.3333333333334" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="AnonymizationSpec" data-to="KAnonymitySpec" data-type="realization" data-marker-at="from" points="1918.0359999999998,1008 1918.0359999999998,1018 1732.3026666666667,1018 1732.3026666666667,1082.4" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="TechniqueEvaluation" data-to="KAnonymityEvaluation" data-type="realization" data-marker-at="from" points="2831.0026666666663,1008 2831.0026666666663,1068" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="RefinementAgent" data-to="DeterministicCoarseningAgent" data-type="realization" data-marker-at="from" points="2502.836,1184 2502.836,1312" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="SpecCache" data-to="InMemorySpecCache" data-type="realization" data-marker-at="from" points="239.4,442 239.4,532" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="CalciteQueryMiddleware" data-to="CalciteRewriteContext" data-type="composition" data-marker-at="from" points="1260.9026666666666,740 1260.9026666666666,750 1306.5693333333334,750 1306.5693333333334,1068" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-composition)" />
+<polyline class="class-relationship" data-from="CalciteQueryMiddleware" data-to="CalciteInMemoryTable" data-type="composition" data-marker-at="from" points="1163.1693333333333,740 1163.1693333333333,800" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-composition)" />
+<polyline class="class-relationship" data-from="KAnonymityTechnique" data-to="RefinementAgent" data-type="association" data-marker-at="to" points="2318.836,1008 2318.836,1028 2502.836,1028 2502.836,1136" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="KAnonymityTechnique" data-to="KAnonymityValidator" data-type="dependency" data-marker-at="to" points="2229.836,1008 2229.836,1068" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="KAnonymityTechnique" data-to="KAnonymitySpec" data-type="dependency" data-marker-at="to" points="2140.836,1008 2140.836,1028 1802.3026666666667,1028 1802.3026666666667,1082.4" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="KAnonymityTechnique" data-to="KAnonymityEvaluation" data-type="dependency" data-marker-at="to" points="2407.836,1008 2407.836,1018 2755.2693333333327,1018 2755.2693333333327,1068" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="CalciteKAnonymityRewriter" data-to="CalciteRewriteContext" data-type="dependency" data-marker-at="to" points="1540.3693333333333,981.3333333333334 1540.3693333333333,1018 1391.1026666666667,1018 1391.1026666666667,1068" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="CalciteKAnonymityRewriter" data-to="KAnonymitySpec" data-type="dependency" data-marker-at="to" points="1662.3026666666665,981.3333333333334 1662.3026666666667,1082.4" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="KAnonymitySpec" data-to="SuppressionConfig" data-type="composition" data-marker-at="from" points="1685.636,1230.4 1685.636,1312" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-composition)" />
+<polyline class="class-relationship" data-from="KAnonymitySpec" data-to="QiRule" data-type="composition" data-marker-at="from" points="1778.9693333333335,1230.4 1778.9693333333335,1262 1916.536,1262 1916.536,1312" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-composition)" />
+<polyline class="class-relationship" data-from="QiRule" data-to="QiStrategy" data-type="association" data-marker-at="to" points="1916.536,1500 1916.536,1560" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="KAnonymityEvaluation" data-to="BucketStats" data-type="composition" data-marker-at="from" points="2793.1359999999995,1252 2793.136,1312" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-composition)" />
+<g class="class-node" data-id="AnonymizationExecutor" data-label="AnonymizationExecutor">
+  <rect x="754.4037142857143" y="40" width="398.8" height="188" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="754.4037142857143" y="40" width="398.8" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="953.8037142857142" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">AnonymizationExecutor</text>
+  <line x1="754.4037142857143" y1="72" x2="1153.2037142857143" y2="72" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="762.4037142857143" y="86" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">middleware</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">QueryMiddleware</tspan></text>
+  <text x="762.4037142857143" y="106" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">techniqueRegistry</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">TechniqueRegistry</tspan></text>
+  <text x="762.4037142857143" y="126" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">rewriterRegistry</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">RewriterRegistry</tspan></text>
+  <text x="762.4037142857143" y="146" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">schemaCatalog</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">SchemaCatalog</tspan></text>
+  <text x="762.4037142857143" y="166" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">specCache</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">SpecCache</tspan></text>
+  <line x1="754.4037142857143" y1="180" x2="1153.2037142857143" y2="180" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="762.4037142857143" y="194" class="mono" dy="0.35em" font-size="11" font-weight="400" text-decoration="underline"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">builder()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">$ Builder</tspan></text>
+  <text x="762.4037142857143" y="214" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">execute(sql, baselineSpec)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">AnonymizationExecutionResult</tspan></text>
+</g>
+<g class="class-node" data-id="TechniqueRegistry" data-label="TechniqueRegistry">
+  <rect x="2091.4359999999997" y="326" width="365.8" height="108" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2091.4359999999997" y="326" width="365.8" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2274.336" y="342" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">TechniqueRegistry</text>
+  <line x1="2091.4359999999997" y1="358" x2="2457.236" y2="358" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="2091.4359999999997" y1="366" x2="2457.236" y2="366" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2099.4359999999997" y="380" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">register(technique)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">TechniqueRegistry</tspan></text>
+  <text x="2099.4359999999997" y="400" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">find(techniqueId)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Optional~AnonymizationTechnique~</tspan></text>
+  <text x="2099.4359999999997" y="420" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">requireForSpec(spec)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">AnonymizationTechnique</tspan></text>
+</g>
+<g class="class-node" data-id="RewriterRegistry" data-label="RewriterRegistry">
+  <rect x="1398.636" y="326" width="405.4" height="108" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1398.636" y="326" width="405.4" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1601.336" y="342" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">RewriterRegistry</text>
+  <line x1="1398.636" y1="358" x2="1804.036" y2="358" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="1398.636" y1="366" x2="1804.036" y2="366" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1406.636" y="380" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">register(rewriter)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">RewriterRegistry</tspan></text>
+  <text x="1406.636" y="400" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">find(techId, mwId, specType)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Optional~TechniqueRewriter~</tspan></text>
+  <text x="1406.636" y="420" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">require(techId, mwId, specType)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">TechniqueRewriter</tspan></text>
+</g>
+<g class="class-node" data-id="QueryMiddleware" data-label="QueryMiddleware" data-annotation="interface">
+  <rect x="1065.436" y="288" width="293.2" height="184" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1065.436" y="288" width="293.2" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1212.0359999999998" y="300" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="1212.0359999999998" y="318" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">QueryMiddleware</text>
+  <line x1="1065.436" y1="336" x2="1358.636" y2="336" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="1065.436" y1="344" x2="1358.636" y2="344" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1073.436" y="358" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">id()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+  <text x="1073.436" y="378" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">analyze(sql)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">QueryAnalysis</tspan></text>
+  <text x="1073.436" y="398" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">executeQuery(sql)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">List</tspan></text>
+  <text x="1073.436" y="418" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">countRows(sql)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">long</tspan></text>
+  <text x="1073.436" y="438" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">schemaCatalog()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Optional~SchemaCatalog~</tspan></text>
+  <text x="1073.436" y="458" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">capability(type)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Optional~C~</tspan></text>
+</g>
+<g class="class-node" data-id="TechniqueRewriter" data-label="TechniqueRewriter&lt;S&gt;" data-annotation="interface">
+  <rect x="1418.436" y="544" width="365.8" height="184" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1418.436" y="544" width="365.8" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1601.336" y="556" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="1601.336" y="574" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">TechniqueRewriter</text>
+  <line x1="1418.436" y1="592" x2="1784.2359999999999" y2="592" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1426.436" y="606" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">String</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">ANY_MIDDLEWARE$</tspan></text>
+  <line x1="1418.436" y1="620" x2="1784.2359999999999" y2="620" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1426.436" y="634" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">techniqueId()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+  <text x="1426.436" y="654" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">middlewareId()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+  <text x="1426.436" y="674" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">specType()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Class~S~</tspan></text>
+  <text x="1426.436" y="694" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">rewrite(sql, spec, mw)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">RewrittenQuery</tspan></text>
+  <text x="1426.436" y="714" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">rewriteForAnalysis(sql, spec, mw)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Optional~String~</tspan></text>
+</g>
+<g class="class-node" data-id="AnonymizationSpec" data-label="AnonymizationSpec" data-annotation="interface">
+  <rect x="1824.2359999999999" y="904" width="187.6" height="104" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1824.2359999999999" y="904" width="187.6" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1918.0359999999998" y="916" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="1918.0359999999998" y="934" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">AnonymizationSpec</text>
+  <line x1="1824.2359999999999" y1="952" x2="2011.8359999999998" y2="952" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="1824.2359999999999" y1="960" x2="2011.8359999999998" y2="960" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1832.2359999999999" y="974" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">techniqueId()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+  <text x="1832.2359999999999" y="994" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">policyCacheKey()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+</g>
+<g class="class-node" data-id="TechniqueEvaluation" data-label="TechniqueEvaluation" data-annotation="interface">
+  <rect x="2737.202666666666" y="864" width="187.6" height="144" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2737.202666666666" y="864" width="187.6" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2831.0026666666663" y="876" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="2831.0026666666663" y="894" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">TechniqueEvaluation</text>
+  <line x1="2737.202666666666" y1="912" x2="2924.802666666666" y2="912" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="2737.202666666666" y1="920" x2="2924.802666666666" y2="920" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2745.202666666666" y="934" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">isSatisfied()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">boolean</tspan></text>
+  <text x="2745.202666666666" y="954" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">isEmptyResult()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">boolean</tspan></text>
+  <text x="2745.202666666666" y="974" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">lossScore()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">double</tspan></text>
+  <text x="2745.202666666666" y="994" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">resultRows()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">List</tspan></text>
+</g>
+<g class="class-node" data-id="SpecCache" data-label="SpecCache" data-annotation="interface">
+  <rect x="40" y="318" width="398.8" height="124" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="318" width="398.8" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="239.4" y="330" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="239.4" y="348" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">SpecCache</text>
+  <line x1="40" y1="366" x2="438.8" y2="366" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="40" y1="374" x2="438.8" y2="374" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="48" y="388" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">get(techId, shapeHash, policyKey, schemaVer)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Optional</tspan></text>
+  <text x="48" y="408" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">put(techId, shapeHash, policyKey, schemaVer, spec)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+  <text x="48" y="428" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">invalidate(schemaVer)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+</g>
+<g class="class-node" data-id="SchemaCatalog" data-label="SchemaCatalog" data-annotation="interface">
+  <rect x="478.8" y="288" width="306.4" height="144" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="478.8" y="288" width="306.4" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="632" y="300" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="632" y="318" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">SchemaCatalog</text>
+  <line x1="478.8" y1="336" x2="785.2" y2="336" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="478.8" y1="344" x2="785.2" y2="344" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="486.8" y="358" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getColumnNames(schema, table)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Set~String~</tspan></text>
+  <text x="486.8" y="378" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getColumnType(schema, table, col)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+  <text x="486.8" y="398" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getTableSchema(schema, table)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Map</tspan></text>
+  <text x="486.8" y="418" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getSchemaVersion()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+</g>
+<g class="class-node" data-id="CalciteQueryMiddleware" data-label="CalciteQueryMiddleware">
+  <rect x="1065.436" y="532" width="293.2" height="208" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1065.436" y="532" width="293.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1212.0359999999998" y="548" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">CalciteQueryMiddleware</text>
+  <line x1="1065.436" y1="564" x2="1358.636" y2="564" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1073.436" y="578" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">String</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">ID$</tspan></text>
+  <line x1="1065.436" y1="592" x2="1358.636" y2="592" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1073.436" y="606" class="mono" dy="0.35em" font-size="11" font-weight="400" text-decoration="underline"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">builder()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">$ Builder</tspan></text>
+  <text x="1073.436" y="626" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">id()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+  <text x="1073.436" y="646" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">analyze(sql)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">QueryAnalysis</tspan></text>
+  <text x="1073.436" y="666" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">executeQuery(sql)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">List</tspan></text>
+  <text x="1073.436" y="686" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">countRows(sql)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">long</tspan></text>
+  <text x="1073.436" y="706" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">schemaCatalog()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Optional~SchemaCatalog~</tspan></text>
+  <text x="1073.436" y="726" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">capability(type)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Optional~C~</tspan></text>
+</g>
+<g class="class-node" data-id="KAnonymityTechnique" data-label="KAnonymityTechnique">
+  <rect x="2051.836" y="800" width="445" height="208" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2051.836" y="800" width="445" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2274.336" y="816" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">KAnonymityTechnique</text>
+  <line x1="2051.836" y1="832" x2="2496.836" y2="832" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2059.836" y="846" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">String</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">ID$</tspan></text>
+  <line x1="2051.836" y1="860" x2="2496.836" y2="860" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2059.836" y="874" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">id()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+  <text x="2059.836" y="894" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">specType()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Class~KAnonymitySpec~</tspan></text>
+  <text x="2059.836" y="914" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">validateSpec(spec, analysis, catalog)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">List~String~</tspan></text>
+  <text x="2059.836" y="934" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">validateRefinement(prev, cand, analysis, catalog)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">List~String~</tspan></text>
+  <text x="2059.836" y="954" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">evaluate(sql, rewritten, spec, mw)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">KAnonymityEvaluation</tspan></text>
+  <text x="2059.836" y="974" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">supportsRefinement()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">boolean</tspan></text>
+  <text x="2059.836" y="994" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">proposeRefinement(ctx)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Optional~KAnonymitySpec~</tspan></text>
+</g>
+<g class="class-node" data-id="CalciteKAnonymityRewriter" data-label="CalciteKAnonymityRewriter">
+  <rect x="1418.436" y="853.3333333333334" width="365.8" height="128" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1418.436" y="853.3333333333334" width="365.8" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1601.336" y="869.3333333333334" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">CalciteKAnonymityRewriter</text>
+  <line x1="1418.436" y1="885.3333333333334" x2="1784.2359999999999" y2="885.3333333333334" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="1418.436" y1="893.3333333333334" x2="1784.2359999999999" y2="893.3333333333334" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1426.436" y="907.3333333333334" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">techniqueId()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+  <text x="1426.436" y="927.3333333333334" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">middlewareId()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+  <text x="1426.436" y="947.3333333333334" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">rewrite(sql, spec, mw)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">RewrittenQuery</tspan></text>
+  <text x="1426.436" y="967.3333333333334" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">rewriteForAnalysis(sql, spec, mw)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Optional~String~</tspan></text>
+</g>
+<g class="class-node" data-id="KAnonymitySpec" data-label="KAnonymitySpec">
+  <rect x="1592.3026666666667" y="1082.4" width="280" height="148" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1592.3026666666667" y="1082.4" width="280" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1732.3026666666667" y="1098.4" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">KAnonymitySpec</text>
+  <line x1="1592.3026666666667" y1="1114.4" x2="1872.3026666666667" y2="1114.4" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="1592.3026666666667" y1="1122.4" x2="1872.3026666666667" y2="1122.4" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1600.3026666666667" y="1136.4" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">k()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">int</tspan></text>
+  <text x="1600.3026666666667" y="1156.4" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">suppressionConfig()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">SuppressionConfig</tspan></text>
+  <text x="1600.3026666666667" y="1176.4" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">qiRules()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">List~QiRule~</tspan></text>
+  <text x="1600.3026666666667" y="1196.4" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">techniqueId()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+  <text x="1600.3026666666667" y="1216.4" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">policyCacheKey()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+</g>
+<g class="class-node" data-id="KAnonymityEvaluation" data-label="KAnonymityEvaluation" data-annotation="record">
+  <rect x="2679.5359999999996" y="1068" width="227.2" height="184" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2679.5359999999996" y="1068" width="227.2" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2793.1359999999995" y="1080" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;record&gt;&gt;</text>
+  <text x="2793.1359999999995" y="1098" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">KAnonymityEvaluation</text>
+  <line x1="2679.5359999999996" y1="1116" x2="2906.7359999999994" y2="1116" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2687.5359999999996" y="1130" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">long</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">totalEligibleRows</tspan></text>
+  <text x="2687.5359999999996" y="1150" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">long</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">retainedRows</tspan></text>
+  <text x="2687.5359999999996" y="1170" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">double</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">maxSuppressionRatio</tspan></text>
+  <text x="2687.5359999999996" y="1190" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">List~BucketStats~</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">bucketStats</tspan></text>
+  <text x="2687.5359999999996" y="1210" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">List</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">resultRows</tspan></text>
+  <line x1="2679.5359999999996" y1="1224" x2="2906.7359999999994" y2="1224" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2687.5359999999996" y="1238" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">suppressionRatio()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">double</tspan></text>
+</g>
+<g class="class-node" data-id="DeterministicCoarseningAgent" data-label="DeterministicCoarseningAgent">
+  <rect x="2329.836" y="1312" width="346" height="68" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2329.836" y="1312" width="346" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2502.836" y="1328" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">DeterministicCoarseningAgent</text>
+  <line x1="2329.836" y1="1344" x2="2675.836" y2="1344" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="2329.836" y1="1352" x2="2675.836" y2="1352" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2337.836" y="1366" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">proposeRefinement(ctx)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Optional~KAnonymitySpec~</tspan></text>
+</g>
+<g class="class-node" data-id="InMemorySpecCache" data-label="InMemorySpecCache">
+  <rect x="40" y="532" width="398.8" height="108" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="532" width="398.8" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="239.4" y="548" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">InMemorySpecCache</text>
+  <line x1="40" y1="564" x2="438.8" y2="564" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="40" y1="572" x2="438.8" y2="572" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="48" y="586" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">get(techId, shapeHash, policyKey, schemaVer)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Optional</tspan></text>
+  <text x="48" y="606" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">put(techId, shapeHash, policyKey, schemaVer, spec)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+  <text x="48" y="626" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">invalidate(schemaVer)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+</g>
+<g class="class-node" data-id="CalciteRewriteContext" data-label="CalciteRewriteContext">
+  <rect x="1222.036" y="1068" width="253.6" height="168" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1222.036" y="1068" width="253.6" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1348.836" y="1084" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">CalciteRewriteContext</text>
+  <line x1="1222.036" y1="1100" x2="1475.636" y2="1100" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="1222.036" y1="1108" x2="1475.636" y2="1108" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1230.036" y="1122" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">frameworkConfig()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">FrameworkConfig</tspan></text>
+  <text x="1230.036" y="1142" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">sqlDialect()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">SqlDialect</tspan></text>
+  <text x="1230.036" y="1162" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">newRelBuilder()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">RelBuilder</tspan></text>
+  <text x="1230.036" y="1182" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">parseQuery(sql)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">SqlNode</tspan></text>
+  <text x="1230.036" y="1202" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">sqlToRelNode(parsed)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">RelNode</tspan></text>
+  <text x="1230.036" y="1222" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">relToSql(relNode)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+</g>
+<g class="class-node" data-id="CalciteInMemoryTable" data-label="CalciteInMemoryTable">
+  <rect x="1029.7693333333332" y="800" width="266.79999999999995" height="88" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1029.7693333333332" y="800" width="266.79999999999995" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1163.1693333333333" y="816" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">CalciteInMemoryTable</text>
+  <line x1="1029.7693333333332" y1="832" x2="1296.5693333333331" y2="832" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="1029.7693333333332" y1="840" x2="1296.5693333333331" y2="840" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1037.7693333333332" y="854" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getRowType(typeFactory)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">RelDataType</tspan></text>
+  <text x="1037.7693333333332" y="874" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">scan(root)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Enumerable</tspan></text>
+</g>
+<g class="class-node" data-id="KAnonymityValidator" data-label="KAnonymityValidator">
+  <rect x="2056.836" y="1068" width="346" height="108" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2056.836" y="1068" width="346" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2229.836" y="1084" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">KAnonymityValidator</text>
+  <line x1="2056.836" y1="1100" x2="2402.836" y2="1100" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="2056.836" y1="1108" x2="2402.836" y2="1108" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2064.836" y="1122" class="mono" dy="0.35em" font-size="11" font-weight="400" text-decoration="underline"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">validate(spec, tableCols)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">$ List~String~</tspan></text>
+  <text x="2064.836" y="1142" class="mono" dy="0.35em" font-size="11" font-weight="400" text-decoration="underline"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">validateQueryColumns(spec, cols)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">$ List~String~</tspan></text>
+  <text x="2064.836" y="1162" class="mono" dy="0.35em" font-size="11" font-weight="400" text-decoration="underline"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">isCoarserThan(prev, next)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">$ boolean</tspan></text>
+</g>
+<g class="class-node" data-id="QiRule" data-label="QiRule">
+  <rect x="1829.336" y="1312" width="174.4" height="188" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1829.336" y="1312" width="174.4" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1916.536" y="1328" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">QiRule</text>
+  <line x1="1829.336" y1="1344" x2="2003.736" y2="1344" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="1829.336" y1="1352" x2="2003.736" y2="1352" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1837.336" y="1366" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">columnName()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+  <text x="1837.336" y="1386" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">strategy()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">QiStrategy</tspan></text>
+  <text x="1837.336" y="1406" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">bounds()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">List~Double~</tspan></text>
+  <text x="1837.336" y="1426" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">labels()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">List~String~</tspan></text>
+  <text x="1837.336" y="1446" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">prefixLength()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">int</tspan></text>
+  <text x="1837.336" y="1466" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">minPrefixLength()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">int</tspan></text>
+  <text x="1837.336" y="1486" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">maskSuffix()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">String</tspan></text>
+</g>
+<g class="class-node" data-id="QiStrategy" data-label="QiStrategy" data-annotation="enumeration">
+  <rect x="1856.536" y="1560" width="120" height="124" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1856.536" y="1560" width="120" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1916.536" y="1572" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;enumeration&gt;&gt;</text>
+  <text x="1916.536" y="1590" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">QiStrategy</text>
+  <line x1="1856.536" y1="1608" x2="1976.536" y2="1608" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1864.536" y="1622" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-sec)">RANGE_BUCKETS</tspan></text>
+  <text x="1864.536" y="1642" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-sec)">PREFIX_MASK</tspan></text>
+  <text x="1864.536" y="1662" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-sec)">SUPPRESS</tspan></text>
+  <line x1="1856.536" y1="1676" x2="1976.536" y2="1676" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="SuppressionConfig" data-label="SuppressionConfig" data-annotation="record">
+  <rect x="1581.936" y="1312" width="207.4" height="84" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1581.936" y="1312" width="207.4" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1685.636" y="1324" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;record&gt;&gt;</text>
+  <text x="1685.636" y="1342" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">SuppressionConfig</text>
+  <line x1="1581.936" y1="1360" x2="1789.336" y2="1360" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1589.936" y="1374" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">double</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">maxSuppressionRatio</tspan></text>
+  <line x1="1581.936" y1="1388" x2="1789.336" y2="1388" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="BucketStats" data-label="BucketStats" data-annotation="record">
+  <rect x="2715.836" y="1312" width="154.6" height="124" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2715.836" y="1312" width="154.6" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2793.136" y="1324" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;record&gt;&gt;</text>
+  <text x="2793.136" y="1342" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">BucketStats</text>
+  <line x1="2715.836" y1="1360" x2="2870.4359999999997" y2="1360" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2723.836" y="1374" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">String</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">bucketKey</tspan></text>
+  <text x="2723.836" y="1394" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">long</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">rowCount</tspan></text>
+  <text x="2723.836" y="1414" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">boolean</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">suppressed</tspan></text>
+  <line x1="2715.836" y1="1428" x2="2870.4359999999997" y2="1428" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="AnonymizationExecutionResult" data-label="AnonymizationExecutionResult">
+  <rect x="825.2" y="288" width="200.23599999999993" height="48" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="825.2" y="288" width="200.23599999999993" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="925.318" y="304" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">AnonymizationExecutionResult</text>
+  <line x1="825.2" y1="320" x2="1025.436" y2="320" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="825.2" y1="328" x2="1025.436" y2="328" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="AnonymizationTechnique" data-label="AnonymizationTechnique">
+  <rect x="2190.52" y="612" width="167.63199999999995" height="48" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2190.52" y="612" width="167.63199999999995" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2274.336" y="628" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">AnonymizationTechnique</text>
+  <line x1="2190.52" y1="644" x2="2358.152" y2="644" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="2190.52" y1="652" x2="2358.152" y2="652" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="RefinementAgent" data-label="RefinementAgent">
+  <rect x="2442.836" y="1136" width="120" height="48" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2442.836" y="1136" width="120" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2502.836" y="1152" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">RefinementAgent</text>
+  <line x1="2442.836" y1="1168" x2="2562.836" y2="1168" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="2442.836" y1="1176" x2="2562.836" y2="1176" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</svg>

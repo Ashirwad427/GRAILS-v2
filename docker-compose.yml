@@ -1,0 +1,114 @@
+services:
+  kyu-service:
+    build:
+      context: ./kyu-service
+      dockerfile: Dockerfile
+    container_name: kyu-service
+    ports:
+      - "8001:8001"
+    environment:
+      - ARTIFACTS_DIR=/app/artifacts
+    volumes:
+      - ./kyu-service/artifacts:/app/artifacts:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8001/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    networks:
+      - ethical-rails-net
+
+  dps-service:
+    build:
+      context: ./grails-dps-rag-hf
+      dockerfile: Dockerfile
+    container_name: dps-service
+    ports:
+      - "8002:8002"
+    env_file:
+      - ./grails-dps-rag-hf/.env
+    volumes:
+      # Mount FAISS index externally (not baked into image)
+      - ./grails-dps-rag-hf/index:/app/index:ro
+      # Persist downloaded SentenceTransformer weights across restarts
+      - hf_cache:/root/.cache/huggingface
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8002/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    networks:
+      - ethical-rails-net
+
+  ethical-guard:
+    build:
+      context: ./queryRewriteAnonymize
+      dockerfile: Dockerfile
+    container_name: ethical-guard
+    ports:
+      - "8003:8003"
+    environment:
+      - SQLITE_DB_PATH=/data/hospital.db
+      - PORT=8003
+    volumes:
+      - ./test_data:/data
+    healthcheck:
+          test: ["CMD-SHELL", "bash -c 'exec 3<>/dev/tcp/localhost/8003 && printf \"GET /health HTTP/1.1\\r\\nHost: localhost\\r\\nConnection: close\\r\\n\\r\\n\" >&3 && grep -q \"200 OK\" <&3'"]
+          interval: 10s
+          timeout: 5s
+          retries: 5
+          start_period: 15s
+    networks:
+      - ethical-rails-net
+  redis:
+    image: redis:7-alpine
+    container_name: redis
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    networks:
+      - ethical-rails-net
+
+  restriction-planner:
+    build:
+      context: ./restriction-planner
+      dockerfile: Dockerfile
+    container_name: restriction-planner
+    ports:
+      - "8000:8000"
+    environment:
+      - KYU_SERVICE_URL=http://kyu-service:8001
+      - DPS_SERVICE_URL=http://dps-service:8002
+      - ETHICAL_GUARD_URL=http://ethical-guard:8003
+      - REDIS_URL=redis://redis:6379/0
+      - KYU_CACHE_TTL_SECONDS=300
+      - DPS_CACHE_TTL_SECONDS=3600
+    depends_on:
+      redis:
+        condition: service_healthy
+      kyu-service:
+        condition: service_healthy
+      dps-service:
+        condition: service_healthy
+      ethical-guard:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+      - ethical-rails-net
+volumes:
+  hf_cache:
+
+networks:
+  ethical-rails-net:
+    driver: bridge
